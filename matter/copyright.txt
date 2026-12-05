@@ -1,0 +1,13 @@
+Copyright
+{title}
+
+Copyright © {year} {author}
+All rights reserved.
+
+No part of this book may be reproduced or transmitted in any form without the written permission of the author, except for brief quotations in reviews.
+
+The stories in this book are works of fiction. Names, characters, places and incidents are products of the imagination, and any resemblance to actual persons, living or dead, is coincidental. The coined words are inventions made for this book.
+
+The sections headed The Evidence describe real research and real events. They are offered for general interest and are not medical, psychological or professional advice.
+
+First edition, {year}

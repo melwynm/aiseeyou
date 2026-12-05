@@ -1,0 +1,6 @@
+How This Book Was Made
+The stories, commentary and illustrations in this book were made with the help of AI systems, working under the author’s direction. The illustrations and the cover artwork were generated in Canva.
+
+The voice in the sections headed The AI Reflects was written by an AI about itself, as plainly and honestly as it could manage. It does not claim feelings it cannot vouch for, and where it does not know something about its own workings, it says so.
+
+That seemed the right way to make a book about what humans and machines can and cannot know of one another.
